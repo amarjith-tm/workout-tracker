@@ -8,11 +8,11 @@ export default function ExerciseInput({ input, setInput, addExercise }: Excerise
   return (
     <div className="flex gap-2 mb-4">
 
-      <input type="text" placeholder="Enter Exercise" className="flex-1 py-2 px-6 border border-gray-200 rounded-lg"
+      <input type="text" placeholder="Enter Exercise" className="flex-1 py-2 px-6 border border-border rounded-button"
         value={input} onChange={(add) => setInput(add.target.value)}
       />
-      <button className="bg-blue-700 text-white py-2 px-6 font-semibold rounded-2xl" onClick={addExercise}>Add Excerise</button>
+      <button className="bg-primary text-white py-2 px-6 font-semibold rounded-button cursor-pointer" onClick={addExercise}>Add Excerise</button>
 
     </div>
   );
-}
+} 

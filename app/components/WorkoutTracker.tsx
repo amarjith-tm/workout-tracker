@@ -76,6 +76,11 @@ export default function WorkoutTracker() {
   //filter ALL,COMPLETED,PENDING
   const [filter, setFilter] = useState("all");
 
+  function clearCompleted() {
+    setExercises(exercises.filter((exercise) => !exercise.completed));
+    setFilter("all");
+  }
+
   const filteredExercises = exercises.filter((exercise) => {
     if (filter === "completed") return exercise.completed;
     if (filter === "pending") return !exercise.completed;
@@ -92,7 +97,7 @@ export default function WorkoutTracker() {
 
         <ExerciseStats total={exercises.length} completedCount={completedCount} />
 
-        <FilterButtons filter={filter} setFilter={setFilter} />
+        <FilterButtons filter={filter} setFilter={setFilter} clearCompleted={clearCompleted} />
 
         <ExerciseItem filteredExercises={filteredExercises} toggleExercise={toggleExercise} deleteExercise={deleteExercise} />
 

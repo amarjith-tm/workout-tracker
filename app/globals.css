@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #1d4ed8;
+
+  --color-border: #e5e7eb;
+
+  --radius-button: 90px;
+}
