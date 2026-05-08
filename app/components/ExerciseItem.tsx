@@ -14,7 +14,7 @@ export default function ExerciseItem({ filteredExercises, toggleExercise, delete
   return (
     <div className="flex flex-col gap-3">
       {filteredExercises.map((newExcerise) => (
-        <div key={newExcerise.id} className="flex items-center justify-between rounded-lg px-4 py-3 border border-gray-200 gap-4">
+        <div key={newExcerise.id} className="flex items-center justify-between rounded-button px-4 py-3 border border-border gap-4">
 
           <div className="flex items-center gap-4">
             <input type="checkbox" checked={newExcerise.completed} onChange={() => toggleExercise(newExcerise.id)} className="w-4 h-4" />
@@ -22,10 +22,10 @@ export default function ExerciseItem({ filteredExercises, toggleExercise, delete
           </div>
 
           <div className="flex items-center gap-3">
-            <p className={newExcerise.completed ? "bg-green-200 text-green-800 text-sm px-4 py-1 rounded-full" : "bg-amber-200 text-amber-600 text-sm px-4 py-1 rounded-full"}>
+            <p className={newExcerise.completed ? "bg-green-200 text-green-800 text-sm px-4 py-1 rounded-button" : "bg-amber-200 text-amber-600 text-sm px-4 py-1 rounded-button"}>
               {newExcerise.completed ? "Completed" : "Pending"}
             </p>
-            <button className="bg-red-600 text-white px-4 py-1 rounded-full" onClick={() => deleteExercise(newExcerise.id)}>Delete</button>
+            <button className="bg-red-600 text-white px-4 py-1 rounded-button" onClick={() => deleteExercise(newExcerise.id)}>Delete</button>
           </div>
 
         </div>
